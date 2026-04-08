@@ -1,2 +1,6 @@
 *.zst
+helix-editor/helix/
 *.tar.gz
+*.zst.sig
+k0sctl-bin/k0sctl-linux-amd64-0.29.0
+k0s-bin/k0s-v1.35.2+k0s.0-amd64

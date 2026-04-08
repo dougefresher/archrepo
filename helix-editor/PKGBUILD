@@ -1,9 +1,9 @@
 # Maintainer: dougefresh (dchimento@gmail.com)
 # Contributor: Robin Jadoul (aur@ur4ndom.dev)
 # Contributor: Wojciech Kępka (wojciech@wkepka.dev)
-pkgname=helix-editor-git
+pkgname=helix-editor
 _pkgname=helix
-pkgver=25.07.r665.g03d2b4a7a
+pkgver=25.07.202648
 pkgrel=1
 pkgdesc="A text editor written in rust"
 url="https://helix-editor.com"
@@ -21,12 +21,6 @@ sha256sums=('SKIP')
 _bin="hx"
 _lib_path="/usr/lib/${_pkgname}"
 _rt_path="${_lib_path}/runtime"
-
-
-pkgver() {
-    cd "${_pkgname}"
-    git describe --long --tags | sed 's/\([^-]*-g\)/r\1/;s/-/./g'
-}
 
 prepare() {
     cd "${_pkgname}"

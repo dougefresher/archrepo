@@ -1,6 +1,6 @@
-pkgbase = helix-editor-git
+pkgbase = helix-editor
 	pkgdesc = A text editor written in rust
-	pkgver = 25.07.r532.g78b999f11
+	pkgver = 25.07.202648
 	pkgrel = 1
 	url = https://helix-editor.com
 	arch = x86_64
@@ -16,4 +16,4 @@ pkgbase = helix-editor-git
 	source = helix::git+https://github.com/helix-editor/helix.git
 	sha256sums = SKIP
 
-pkgname = helix-editor-git
+pkgname = helix-editor
