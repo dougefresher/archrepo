@@ -50,6 +50,3 @@ package() {
   install -d "$pkgdir/usr/share/"
   cp -r locale "$pkgdir/usr/share/"
 }
-
-
-
