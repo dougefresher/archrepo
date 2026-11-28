@@ -3,7 +3,7 @@
 # Contributor: Wojciech Kępka (wojciech@wkepka.dev)
 pkgname=helix-editor
 _pkgname=helix
-pkgver=25.07.2026311
+pkgver=25.07.20261128
 pkgrel=1
 pkgdesc="A text editor written in rust"
 url="https://helix-editor.com"
